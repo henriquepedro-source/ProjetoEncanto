@@ -1,4 +1,3 @@
-import Header from '@/components/landing/header';
 import HeroSection from '@/components/landing/hero-section';
 import ConnectionSection from '@/components/landing/connection-section';
 import BenefitsSection from '@/components/landing/benefits-section';
@@ -16,7 +15,6 @@ export default function Home() {
   
   return (
     <div className="flex flex-col min-h-screen">
-      <Header />
       <main className="flex-grow">
         <HeroSection ctaLink={ctaLink} />
         <ConnectionSection />
