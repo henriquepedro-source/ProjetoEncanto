@@ -1,7 +1,5 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { CheckCircle, Zap, Smartphone } from 'lucide-react';
 
 type HeroSectionProps = {
@@ -9,8 +7,6 @@ type HeroSectionProps = {
 };
 
 export default function HeroSection({ ctaLink }: HeroSectionProps) {
-    const image = PlaceHolderImages.find(img => img.id === "hero_mockup");
-    
     return (
         <section className="relative overflow-hidden bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-amber-50 to-background">
             <div className="container mx-auto max-w-6xl px-4 pt-20 pb-16 sm:pt-28 sm:pb-24 text-center">
@@ -40,20 +36,6 @@ export default function HeroSection({ ctaLink }: HeroSectionProps) {
                             <span>Leitura em qualquer dispositivo</span>
                         </div>
                     </div>
-                </div>
-
-                <div className="mt-12 animate-in fade-in zoom-in-95 duration-700 delay-300">
-                    {image && (
-                         <Image
-                            src={image.imageUrl}
-                            alt={image.description}
-                            width={800}
-                            height={600}
-                            className="mx-auto rounded-t-lg"
-                            data-ai-hint={image.imageHint}
-                            priority
-                        />
-                    )}
                 </div>
             </div>
         </section>
